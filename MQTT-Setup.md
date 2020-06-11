@@ -13,8 +13,39 @@
   * windows: "MQTT Explorer" is easy to use.
 
 ## 5. Use any mqtt client to access mqtt broker and remotely configure settings
-  * Following topics are published:
-  * Following topics are subscripable:
+  * Topic prefix is `<MQTT_TOPIC_PREFIX><HOSTNAME>/`
+  * Following topics exists (/set are subscribable):
+```brewDetected  
+brewDetectionPower
+brewDetectionPower/set
+brewDetectionSensitivity
+brewDetectionSensitivity/set
+brewReady
+brewtime
+brewtime/set
+custom/Küche.Rancilio/
+events
+heaterUtilization
+heaterUtilization
+pastTemperatureChange
+pidON
+pidON/set
+preinfusion
+preinfusion/set
+preinfusionpause
+preinfusionpause/set
+setPoint
+setPoint/set
+steadyPower
+steadyPower/set
+steadyPowerOffset
+steadyPowerOffset/set
+steadyPowerOffsetTime
+steadyPowerOffsetTime/set
+temperature
+temperature
+temperatureAboveTarget
+```
   * android: you can use following ready-to-use configuration for the application [IoTMQTTPanel](https://play.google.com/store/apps/details?id=snr.lab.iotmqttpanel.prod)
-    * Install app, import config, change "dashboardPrefixTopic" in "Dashboard configurations". Update Username/password. Connect.
+    * Install app, import [IoTMQTTPanel.json](https://github.com/medlor/bleeding-edge-ranciliopid/tree/master/IoTMQTTPanel), change "dashboardPrefixTopic" in "Dashboard configurations". Update Username/password. Connect.
   * ios: (any one can send me a working config for an "free" ios app?)
