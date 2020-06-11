@@ -16,4 +16,5 @@
   * Following topics are published:
   * Following topics are subscripable:
   * android: you can use following ready-to-use configuration for the application [IoTMQTTPanel](https://play.google.com/store/apps/details?id=snr.lab.iotmqttpanel.prod)
+    * Install app, import config, change "dashboardPrefixTopic" in "Dashboard configurations". Update Username/password. Connect.
   * ios: (any one can send me a working config for an "free" ios app?)
