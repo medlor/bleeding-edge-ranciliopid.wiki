@@ -1,18 +1,18 @@
-# 1. Choose mqtt mode in userConfig.h
+## 1. Choose mqtt mode in userConfig.h
 `#define MQTT_ENABLE 1|2`     
   * "0" = off (no MQTT at all)
   * "1" will use an existing mqtt-broker running on another machine. This is the recommended way, because it scales better and you are able to integrate the data better with existing smart-home and monitoring solutions.
   * "2" will install a simple mqtt broker on the arduino. This service can be used to configure the settings remotely but is not tested in other use-cases.
 
-# 2. Adapt all other mqtt relevant settings in userConfig.h
+## 2. Adapt all other mqtt relevant settings in userConfig.h
   * The topics prefix will be "<MQTT_TOPIC_PREFIX><HOSTNAME>/..."
 
-# 3. Compile and Upload new version
+## 3. Compile and Upload new version
 
-# 4. Test mqtt broker with any client.
+## 4. Test mqtt broker with any client.
   * windows: "MQTT Explorer" is easy to use.
 
-# 3. Use any mqtt client to access mqtt broker and remotely configure settings
+## 5. Use any mqtt client to access mqtt broker and remotely configure settings
   * Following topics are published:
   * Following topics are subscripable:
   * android: you can use following ready-to-use configuration for the application [IoTMQTTPanel](https://play.google.com/store/apps/details?id=snr.lab.iotmqttpanel.prod)
