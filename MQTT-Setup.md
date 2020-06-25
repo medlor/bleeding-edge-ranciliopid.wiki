@@ -49,3 +49,9 @@ temperatureAboveTarget
   * android: you can use following ready-to-use configuration for the application [IoTMQTTPanel](https://play.google.com/store/apps/details?id=snr.lab.iotmqttpanel.prod)
     * Install app, import [IoTMQTTPanel.json](https://github.com/medlor/bleeding-edge-ranciliopid/tree/master/IoTMQTTPanel), change "dashboardPrefixTopic" in "Dashboard configurations". Update Username/password. Connect.
   * ios: (any one can send me a working config for an "free" ios app?)
+  * Screenshots:
+<img src="https://github.com/medlor/bleeding-edge-ranciliopid/blob/master/pictures/IoTMQTTPanel/IoTMQTTPanel_1.png" width="240">
+<img src="https://github.com/medlor/bleeding-edge-ranciliopid/blob/master/pictures/IoTMQTTPanel/IoTMQTTPanel_2.png" width="240">
+<img src="https://github.com/medlor/bleeding-edge-ranciliopid/blob/master/pictures/IoTMQTTPanel/IoTMQTTPanel_3.png" width="240">
+<img src="https://github.com/medlor/bleeding-edge-ranciliopid/blob/master/pictures/IoTMQTTPanel/IoTMQTTPanel_4.png" width="240">
+<img src="https://github.com/medlor/bleeding-edge-ranciliopid/blob/master/pictures/IoTMQTTPanel/IoTMQTTPanel_5.png" width="240">
