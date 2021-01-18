@@ -5,7 +5,7 @@
   * "2" will install a simple mqtt broker on the arduino. This service can be used to configure the settings remotely but is not tested in other use-cases.
 
 ## 2. If MQTT_ENABLE==2 then you have to install the uMQTTBroker library.
-If this lib is not available using the "arduino library manager", then you can install the lib manually by copying the folder "uMQTTBroker" (located at arduino-libs/) to your default library folder, which is on my installation "C:\Users\tobias\Documents\Arduino\libraries\uMQTTBroker".
+If the lib [uMQTTBroker](https://github.com/martin-ger/uMQTTBroker) is not available in the "arduino library manager", then you can install the lib manually by copying the folder "uMQTTBroker" (located at arduino-libs/) to your default library folder, which is on my installation "C:\Users\tobias\Documents\Arduino\libraries\uMQTTBroker".
 
 
 ## 3. Adapt all other mqtt relevant settings in userConfig.h
