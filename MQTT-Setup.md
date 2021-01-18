@@ -4,15 +4,19 @@
   * "1" will use an existing mqtt-broker running on another machine. This is the recommended way, because it scales better and you are able to integrate the data better with existing smart-home and monitoring solutions.
   * "2" will install a simple mqtt broker on the arduino. This service can be used to configure the settings remotely but is not tested in other use-cases.
 
-## 2. Adapt all other mqtt relevant settings in userConfig.h
+## 2. If MQTT_ENABLE==2 then you have to install the uMQTTBroker library.
+If this lib is not available using the "arduino library manager", then you can install the lib manually by copying the folder "uMQTTBroker" (located at arduino-libs/) to your default library folder, which is on my installation "C:\Users\tobias\Documents\Arduino\libraries\uMQTTBroker".
+
+
+## 3. Adapt all other mqtt relevant settings in userConfig.h
   * The topics prefix will be "<MQTT_TOPIC_PREFIX><HOSTNAME>/..."
 
-## 3. Compile and Upload new version
+## 4. Compile and Upload new version
 
-## 4. Test mqtt broker with any client.
+## 5. Test mqtt broker with any client.
   * windows: "MQTT Explorer" is easy to use.
 
-## 5. Use any mqtt client to access mqtt broker and remotely configure settings
+## 6. Use any mqtt client to access mqtt broker and remotely configure settings
   * Topic prefix is `<MQTT_TOPIC_PREFIX><HOSTNAME>/`
   * Following topics exists (/set are subscribable):
 ```brewDetected  
