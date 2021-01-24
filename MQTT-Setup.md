@@ -50,7 +50,7 @@ temperature
 temperature
 temperatureAboveTarget
 ```
-  * IMPORTANT: The topics have to be configured to be "retained" else they will not be saved after restart. 
+  * **IMPORTANT**: The topics have to be configured to be "retained" else they will not be saved after restart. 
   * android: you can use following ready-to-use configuration for the application [IoTMQTTPanel](https://play.google.com/store/apps/details?id=snr.lab.iotmqttpanel.prod)
     * Install app, import [IoTMQTTPanel.json](https://github.com/medlor/bleeding-edge-ranciliopid/tree/master/IoTMQTTPanel), change "dashboardPrefixTopic" in "Dashboard configurations". Update Username/password. Connect.
   * Screenshots:
