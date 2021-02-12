@@ -35,4 +35,4 @@
      - p: 0.86        := PID Kp (in percent)
      - i: 0.00( 0.00) := PID KiSum (KiLast) (in percent)
      - d:-25.09       := PID Kd (in percent)
-1. If you need help or have questions, just send me the logs in the [rancilio-pid chat](https://chat.rancilio-pid.de/).
+1. If you need help or have questions, just send me the logs on the [discord server](https://discord.gg/VA5ZeacFdw).
