@@ -18,7 +18,7 @@ If the lib [uMQTTBroker](https://github.com/martin-ger/uMQTTBroker) is not avail
 
 ## 6. Use any mqtt client to access mqtt broker and remotely configure settings
   * Topic prefix is `<MQTT_TOPIC_PREFIX><HOSTNAME>/`
-  * Following topics exists (/set are subscribable):
+  * Following topics exists (/set are to be used to updating settings):
 ```brewDetected  
 brewDetectionPower
 brewDetectionPower/set
@@ -52,7 +52,17 @@ temperature
 temperature
 temperatureAboveTarget
 ```
-  * **IMPORTANT**: The topics have to be configured to be "retained" else they will not be saved after restart. 
+  * **IMPORTANT**: Theses topics have to be configured to be "retained" else they will not be saved after restart. 
+  * Additional writable topics exists to remotely trigger controlActions: (supported raw data: -1 or 0 or 1)
+```actions/BREWING
+actions/STREAMING
+actions/HOTWATER
+actions/CLEANING
+actions/<and many more to come>
+```
+  * **IMPORTANT**: Theses topics should ideally not to be configured to be "retained" because they should not be saved across restarts.
+
+### 6.1. Sample apps for mobiles
   * android: you can use following ready-to-use configuration for the application [IoTMQTTPanel](https://play.google.com/store/apps/details?id=snr.lab.iotmqttpanel.prod)
     * Install app, import [IoTMQTTPanel.json](https://github.com/medlor/bleeding-edge-ranciliopid/tree/master/IoTMQTTPanel), change "dashboardPrefixTopic" in "Dashboard configurations". Update Username/password. Connect.
   * Screenshots:
