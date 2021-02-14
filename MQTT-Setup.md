@@ -40,6 +40,8 @@ preinfusionpause
 preinfusionpause/set
 setPoint
 setPoint/set
+setPointSteam
+setPointSteam/set
 steadyPower
 steadyPower/set
 steadyPowerOffset
