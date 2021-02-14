@@ -40,6 +40,8 @@ Please stick to the following screenshots and use the "virtual pin mapping" as d
   Brew Detection Temperaturdrop := V34
   BurstShot (Type: Button) := V40
   BurstPower := V44
+  TargetTempSteam (Type: Numeric Input) := V50
+
 ```
 - Tab "Preinfusion":
 ```
