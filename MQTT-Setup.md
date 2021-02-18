@@ -64,7 +64,7 @@ actions/<and many more to come>
 
 ### 6.1. Sample apps for mobiles
   * android: you can use following ready-to-use configuration for the application [IoTMQTTPanel](https://play.google.com/store/apps/details?id=snr.lab.iotmqttpanel.prod)
-    * Install app, import [IoTMQTTPanel.json](https://github.com/medlor/bleeding-edge-ranciliopid/tree/master/IoTMQTTPanel), change "dashboardPrefixTopic" in "Dashboard configurations". Update Username/password. Connect.
+    * Install app, import [IoTMQTTPanel.json](https://github.com/medlor/bleeding-edge-ranciliopid/tree/master/IoTMQTTPanel), change "dashboardPrefixTopic" (which is "<MQTT_TOPIC_PREFIX><HOSTNAME>/" , dont forget the trailing "/") in "Dashboard configurations". Update Username/password. Connect.
   * Screenshots:
   <img src="https://github.com/medlor/bleeding-edge-ranciliopid/blob/master/pictures/IoTMQTTPanel/IoTMQTTPanel_1.png" width="240">
   <img src="https://github.com/medlor/bleeding-edge-ranciliopid/blob/master/pictures/IoTMQTTPanel/IoTMQTTPanel_2.png" width="240">
