@@ -16,13 +16,14 @@ If you have already entered the URL of your ESP8266 there, simply write the URL 
 
 # GPIO Pin Testings 
 Hardware: ESP-32 Dev Kit C V4, bought at [AZ-Delivery](https://www.az-delivery.de/products/esp-32-dev-kit-c-v4?_pos=3&_sid=c446042fe&_ss=r)
+  - ATTENTION: ADC2 cannot be used (because WIFI is running)!
   - LED Display: 21,22 (I2C)
   - OUTPUT 
     - Working: 2,4,12,13,16,17,18,23,25,27,32,33
     - High on powerup/reset: 0,2 (should be a strapping pin?),5,14,15
     - Not working: 26 ?, 34, 35, plus other well described ones (pins >32 can only be input)
-    - Prefered not to use as output: 25,26 (DAC), 
+    - Preferred not to use as output: 34,35 (ideally to be used for ADC) 
   - INPUT 
-    - without pullup/down: 34,35
+    - without pullup/down: 34,35 (best used in combination with resistor network to support multiple switches on one GPIO)
   - also check: https://randomnerdtutorials.com/esp32-pinout-reference-gpios/
   - Datasheet: https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf
