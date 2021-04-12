@@ -20,6 +20,10 @@ Please stick to the following screenshots and use the "virtual pin mapping" as d
   HeaterPower := V23
   Temperature Error := V11
   Temperature Change (last 10 sec) := V35
+  Brewing := V101
+  Steaming := V103
+  Cleaning := V107
+  Sleeping := V110
   CurrentTemp/TargetTemp (Type: SuperChart) := V2/V7
   HeaterPower := V23
   Water Temp changes :=V35
