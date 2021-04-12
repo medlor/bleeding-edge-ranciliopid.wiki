@@ -40,14 +40,17 @@ Please stick to the following screenshots and use the "virtual pin mapping" as d
   Brew Detection Temperaturdrop := V34
   BurstShot (Type: Button) := V40
   BurstPower := V44
-  TargetTempSteam (Type: Numeric Input) := V50
+  TargetTemp Steam (Type: Numeric Input) := V50
 
 ```
-- Tab "Preinfusion":
+- Tab "Preinfusion + Cleaning":
 ```
   Brew Time := V8
   Preinfusion Time := V9
   Preinfusion Pause := V10
+  Cleaning Cycles := V61   (read-only, pull)
+  Cleaning Interval:= V62  (read-only, pull)
+  Cleaning Pause := V63    (read-only, pull)
 ```
 
 ## Alternative way to clone blynk app dashboard (experimental)
