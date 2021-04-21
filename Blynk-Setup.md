@@ -43,7 +43,8 @@ Please stick to the following screenshots and use the "virtual pin mapping" as d
   StartTemp := V12
   Brew Detection Temperaturdrop := V34
   BurstShot (Type: Button) := V40
-  BurstPower := V44
+  BurstPower    := V44
+  PowerOffTimer :=V45  (read-only, pull)
   TargetTemp Steam (Type: Numeric Input) := V50
 
 ```
