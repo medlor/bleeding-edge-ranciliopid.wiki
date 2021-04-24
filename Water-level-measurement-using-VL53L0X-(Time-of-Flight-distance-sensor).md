@@ -24,7 +24,7 @@ Currently one sensor is supported.
 # Configuration
 1. Fill your water tank to the level you want to get notified.
 2. Set `#define ENABLE_CALIBRATION_MODE 1`, upload sketch.
-3. Open [debuglog](https://github.com/medlor/bleeding-edge-ranciliopid/wiki/Debugging-Howto)
+3. Open [debug log](https://github.com/medlor/bleeding-edge-ranciliopid/wiki/Debugging-Howto)
 4. Write down the measured distance as mentioned in such log lines:
 ```
 WATER_LEVEL_SENSOR: 211 mm (low_threshold: 200) (took: 1 ms)
