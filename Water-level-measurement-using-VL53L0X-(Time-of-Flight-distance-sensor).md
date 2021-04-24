@@ -33,4 +33,5 @@ WATER_LEVEL_SENSOR: 211 mm (low_threshold: 200) (took: 1 ms)
 
 # Notify
 If water is below the measured distance a warning will be printed on the display and debug logs.
+The water level is checked every 10 seconds.
 
