@@ -5,6 +5,9 @@
 2. `Standard`: In this modification in addition to the heater, "brewing" is also controlled by the esp which allows pre-infusion (by cutting the "hardware-button switched" power to the valve and the pump on demand).
 3. `FullControl`: (ESP32 only) All functionality is directly controlled by the esp. This allows full customization and implementation of any feature. Also all functionality can therefore remotely be activated/deactivated. The ESP32 can run 24/7 if required.
 
+## Feature comparison
+TBD
+
 # Note about Rancilio Silvia 5e+:
 Because the space in the machine in scarce and the automatic power-off after 60min is a pain, we recommend to replace the original Silvia5E power button (which is a trigger) with the [original Silvia<5 power button](https://www.sf-ersatzteile.de/kaffeemaschinen-ersatzteile/rancilio/silvia/schalter-ein-aus-fuer-rancilio) (which is a toggle!!). This costs around 8€. You are then able to remove the "[rancilio's logic box](https://www.sf-ersatzteile.de/kaffeemaschinen-ersatzteile/rancilio/silvia/elektronik-fuer-rancilio-miss-silvia)" in the back of the machine. (Optionally you can open the Silvia5E power button case, remove one spring so that the button can be used as a toggle. But then you are missing the build-in LED which is very handy to see that the machine is powered up.)
 
