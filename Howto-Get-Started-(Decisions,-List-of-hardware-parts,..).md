@@ -1,5 +1,8 @@
 **This page is work in progress.**
 
+**Attention**
+Your are modifying electric circuits driving mains voltage (230V). Mains voltage might be deadly when touched, so take all safety measures. Most of all remove the power plug before opening the case! You act at your own risk and are responsible for the any damages to yourself or any other.
+
 # First you need to decide which hardware-modification is fine for you:
 1. `PidOnly`: This is the most basic modification in which only the heater is controlled by the esp.
 2. `Standard`: In this modification in addition to the heater, "brewing" is also controlled by the esp which allows pre-infusion (by cutting the "hardware-button switched" power to the valve and the pump on demand).
@@ -33,3 +36,9 @@ What to buy (Bill of Materials) - everything I will need regardless of the type 
             - everything in Standard mod
             - whatever is extra for Full control
 ```
+
+
+
+***
+Disclaimer
+THIS SOFTWARE AND GUIDES ARE PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS IS” AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
