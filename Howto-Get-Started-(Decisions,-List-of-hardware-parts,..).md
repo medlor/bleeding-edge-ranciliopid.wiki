@@ -18,6 +18,7 @@ Additionally following parts might be required:
 
 ***
 
+```
 What to buy (Bill of Materials) - everything I will need regardless of the type of modification
     - 5V 3A PSU (for example MeanWell RS-15-5)
     - ESP32 dev board
@@ -28,3 +29,4 @@ What to buy (Bill of Materials) - everything I will need regardless of the type 
         Full control
             - everything in Standard mod
             - whatever is extra for Full control
+```
