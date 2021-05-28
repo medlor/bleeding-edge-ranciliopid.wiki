@@ -18,3 +18,7 @@ https://manual.rancilio-pid.de/de/software-part-I/arduino.html
 
 # Platformio
 1. Open project folder and choose profile in platformio.ini. Libraries will be fetched automatically.
+2. Open VSCode's settings.json and add:
+   "terminal.integrated.env.windows": {
+        "OTAPASSWORD": "YOUR_OTA_PASSWORD"
+    },
