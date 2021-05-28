@@ -1,0 +1,20 @@
+A general guidance on how to setup the IDE can be found here:
+https://manual.rancilio-pid.de/de/software-part-I/arduino.html
+
+
+# Arduino
+1. Copy following libraries from libraries/ into C:\Users\tobias\Documents\Arduino\libraries:
+   * RemoteDebug
+   * Optional: uMQTTBroker
+2. Manually install using "Library Manager"
+   - U8g2 (tested with 2.28.10)
+   - OneWire (tested with 2.3.5)
+   - PubSubClient (tested with 2.8.0)
+   - DallasTemperature (tested with 3.9.0)
+   - ZacWire for TSIC (tested with 1.3.2)
+   - Blynk (tested with 1.0.0)
+   - Optional: VL53L0X (tested with 1.3.0)
+
+
+# Platformio
+1. Open project folder and choose profile in platformio.ini. Libraries will be fetched automatically.
