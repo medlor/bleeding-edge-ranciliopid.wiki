@@ -3,10 +3,11 @@ https://manual.rancilio-pid.de/de/software-part-I/arduino.html
 
 
 # Arduino
+1. Be sure to install "Arduino ESP8266 Version <v3.x.x!" (external libraries do not yet support this version)
 1. Copy following libraries from libraries/ into C:\Users\tobias\Documents\Arduino\libraries:
    * RemoteDebug
    * Optional: uMQTTBroker
-2. Manually install using "Library Manager"
+1. Manually install using "Library Manager"
    - U8g2 (tested with 2.28.10)
    - OneWire (tested with 2.3.5)
    - PubSubClient (tested with 2.8.0)
