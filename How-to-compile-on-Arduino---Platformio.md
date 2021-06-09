@@ -3,7 +3,7 @@ https://manual.rancilio-pid.de/de/software-part-I/arduino.html
 
 
 # Arduino
-1. Be sure to install "Arduino ESP8266 Version <v3.x.x!" (external libraries do not yet support this version)
+1. Be sure to install the "board-manager" "Arduino ESP8266" Version v2.x.x! (external libraries do not yet support this version)
 1. Copy following libraries from libraries/ into C:\Users\tobias\Documents\Arduino\libraries:
    * RemoteDebug
    * Optional: uMQTTBroker
