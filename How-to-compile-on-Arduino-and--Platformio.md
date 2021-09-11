@@ -4,14 +4,15 @@ https://manual.rancilio-pid.de/de/software-part-I/arduino.html
 
 # Arduino
 1. Be sure to install the "board-manager" "Arduino ESP8266" Version v2.x.x! (external libraries do not yet support this version)
-1. Copy following libraries from libraries/ into C:\Users\tobias\Documents\Arduino\libraries:
+1. Copy following libraries from libraries/ into C:\Users\USERNAME\Documents\Arduino\libraries:
+   * ZACwire_for_TSic (this is a fixed version of v1.3.3 found in "Library Manager". If v1.3.4 or later is available in "Library Manager" then you can use this one)
    * Optional: uMQTTBroker
 1. Manually install using "Library Manager"
    - U8g2 (tested with 2.28.10)
    - OneWire (tested with 2.3.5)
    - PubSubClient (tested with 2.8.0)
    - DallasTemperature (tested with 3.9.0)
-   - ZacWire for TSIC (tested with 1.3.2)
+   - ZacWire for TSIC (tested with [1.3.3_fix](https://github.com/medlor/ZACwire-Library) or try a version AFTER 1.3.3)
    - Blynk (tested with 1.0.0)
    - Optional: VL53L0X (tested with 1.3.0)
 
