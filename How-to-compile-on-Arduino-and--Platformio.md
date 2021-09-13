@@ -15,6 +15,7 @@ https://manual.rancilio-pid.de/de/software-part-I/arduino.html
    - ZacWire for TSIC (tested with [1.3.3_fix](https://github.com/medlor/ZACwire-Library) or try a version AFTER 1.3.3)
    - Blynk (tested with 1.0.0)
    - Optional: VL53L0X (tested with 1.3.0)
+   - Optional: FastLed (tested with 3.4.0)
 
 
 # Platformio
