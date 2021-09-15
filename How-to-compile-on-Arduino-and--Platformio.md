@@ -3,10 +3,12 @@ https://manual.rancilio-pid.de/de/software-part-I/arduino.html
 
 
 # Arduino
-1. Be sure to install the "board-manager" "Arduino ESP8266" Version v2.x.x! (external libraries do not yet support this version)
+1. Be sure to install the "board-manager" 
+   * "Arduino ESP8266" Version v2.x.x! (external libraries do not yet support this version)
+   * "esp32" Version v1.0.6!
 1. Copy following libraries from libraries/ into C:\Users\USERNAME\Documents\Arduino\libraries:
    * ZACwire_for_TSic (this is a fixed version of v1.3.3 found in "Library Manager". If v1.3.4 or later is available in "Library Manager" then you can use this one)
-     * You probably have to delete any other subdirectory which is used to read the "ZACwire" protocol.
+     * You probably have to delete any other subdirectories with "ZACwire" in its name.
    * Optional: uMQTTBroker
 1. Manually install using "Library Manager"
    - U8g2 (tested with 2.28.10)
