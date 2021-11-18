@@ -11,6 +11,7 @@ https://manual.rancilio-pid.de/de/software-part-I/arduino.html
      * You probably have to delete any other subdirectories with "ZACwire" in its name.
    * Optional: uMQTTBroker
 1. Manually install using "Library Manager"
+   - ArduinoOTA
    - U8g2 (tested with 2.28.10)
    - OneWire (tested with 2.3.5)
    - PubSubClient (tested with 2.8.0)
