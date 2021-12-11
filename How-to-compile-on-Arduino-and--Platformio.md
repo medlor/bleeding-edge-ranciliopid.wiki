@@ -20,6 +20,7 @@ https://manual.rancilio-pid.de/de/software-part-I/arduino.html
    - Blynk (tested with 1.0.0)
    - Optional: VL53L0X (tested with 1.3.0)
    - Optional: FastLed (tested with 3.4.0)
+   - Optional: MAX6675 library (tested with 1.1.0)
 
 
 # Platformio
