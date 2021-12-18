@@ -3,12 +3,15 @@ Unfortunately you have to manually build your dashboard (config does not fit in 
 Please stick to the following screenshots and use the "virtual pin mapping" as described:
 
 ## Blynk application screenshots
+[Blynk Short Move Showcase](https://github.com/medlor/bleeding-edge-ranciliopid/tree/master/blynk/blynk-showcase_v3.1.0.mp4)
+<br>
 <p align="center">
 <img src="https://github.com/medlor/ranciliopid/blob/master/pictures/blynk-app/blynk_app_status.jpg" height="500">
 <img src="https://github.com/medlor/ranciliopid/blob/master/pictures/blynk-app/blynk_app_controller.jpg" height="500">
 <img src="https://github.com/medlor/ranciliopid/blob/master/pictures/blynk-app/blynk_app_controller2.jpg" height="500">
 <img src="https://github.com/medlor/ranciliopid/blob/master/pictures/blynk-app/blynk_app_preinfusion.jpg" height="500">
 </p>
+
 
 ## Blynk Pin Mapping
 - Tab "Status":
