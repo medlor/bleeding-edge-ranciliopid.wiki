@@ -12,6 +12,7 @@ https://manual.rancilio-pid.de/de/software-part-I/arduino.html
    * Optional: uMQTTBroker
 1. Manually install using "Library Manager"
    - ArduinoOTA
+   - RemoteDebug (tested with 3.0.5)
    - U8g2 (tested with 2.28.10)
    - OneWire (tested with 2.3.5)
    - PubSubClient (tested with 2.8.0)
