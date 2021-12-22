@@ -47,8 +47,6 @@ Please stick to the following screenshots and use the "virtual pin mapping" as d
   SteadyPower Offset Power := V42
   StartTemp := V12
   Brew Detection Temperaturdrop := V34
-  BurstShot (Type: Button) := V40
-  BurstPower    := V44
   PowerOffTimer :=V45  (read-only, pull)
   TargetTemp Steam (Type: Numeric Input) := V50
 
