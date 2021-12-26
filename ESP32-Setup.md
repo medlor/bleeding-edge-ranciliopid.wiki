@@ -17,7 +17,8 @@ If you have already entered the URL of your ESP8266 there, simply write the URL 
 # GPIO Pin Testings 
 Hardware: ESP-32 Dev Kit C V4, bought at [AZ-Delivery](https://www.az-delivery.de/products/esp-32-dev-kit-c-v4?_pos=3&_sid=c446042fe&_ss=r)
   - ATTENTION: ADC2 cannot be used (because WIFI is running)!
-  - LED Display: 21,22 (I2C)
+  - LED Display using I2C: 21,22
+   - ATTENTION: This I2C connection cannot be used by other I2C components. Use separate I2C ports instead (eg 17,4).
   - OUTPUT 
     - Working: 2,4,12,13,16,17,18,23,25,27,32,33
     - High on powerup/reset: 0,2 (should be a strapping pin?),5,14,15
