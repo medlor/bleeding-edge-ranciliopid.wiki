@@ -19,9 +19,9 @@ see git (TODO)
 just enable the setting in userConfig.h
 ```
 #define SCALE_SENSOR_ENABLE                 1     // 0=Off (default), 1=On  (only HX711 supported)
-#define SCALE_SENSOR_DATA_PIN              17     //davor 13 auf dev // HX711 Data Pin
-#define SCALE_SENSOR_CLK_PIN               23     // 12 is broken!         // HX711 Clock Pin
-#define SCALE_SENSOR_CALIBRATION_WEIGHT    167.0  // any known weight which is used for calibration (in gramm)
+#define SCALE_SENSOR_DATA_PIN              17     // HX711 Data Pin
+#define SCALE_SENSOR_CLK_PIN               23     // HX711 Clock Pin
+#define SCALE_SENSOR_CALIBRATION_WEIGHT    167.0  // any known weight which is used for calibration (in gram)
 #define SCALE_SENSOR_CALIBRATION_FACTOR    5305.0 // manually determined calibration factor (initial 1.0)
 ```
 
