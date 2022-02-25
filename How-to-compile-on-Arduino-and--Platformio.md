@@ -11,9 +11,11 @@ https://manual.rancilio-pid.de/de/software-part-I/arduino.html
      * You probably have to delete any other subdirectories with "ZACwire" in its name.
    * Optional: uMQTTBroker
    * Optional: HX711_ADC_fix (also found at https://github.com/medlor/HX711_ADC)
+   * Optional: RemoteDebug
 1. Manually install using "Library Manager"
    - ArduinoOTA
    - RemoteDebug (tested with 3.0.5)
+     - **Attention: If you got errors about missing <hwcrypto/sha.h>, then downgrade "esp32" in boards-manager to v1.0.6!**
    - U8g2 (tested with 2.28.10)
    - OneWire (tested with 2.3.5)
    - PubSubClient (tested with 2.8.0)
