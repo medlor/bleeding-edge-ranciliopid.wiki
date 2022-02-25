@@ -10,6 +10,7 @@ https://manual.rancilio-pid.de/de/software-part-I/arduino.html
    * ZACwire_for_TSic (this is a fixed version of v1.3.3 found in "Library Manager")
      * You probably have to delete any other subdirectories with "ZACwire" in its name.
    * Optional: uMQTTBroker
+   * Optional: HX711_ADC_fix (also found at https://github.com/medlor/HX711_ADC)
 1. Manually install using "Library Manager"
    - ArduinoOTA
    - RemoteDebug (tested with 3.0.5)
