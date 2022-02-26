@@ -15,51 +15,7 @@ Please stick to the following screenshots and use the "virtual pin mapping" as d
 
 
 ## Blynk Pin Mapping
-- Tab "Status":
-```
-  On/OFF (Type: Styled Button) := V13
-  EspressoReady (Type: Led) := V14
-  TargetTemp (Type: Numeric Input) := V7
-  CurrentTemp (Type: Labeled Value) := V2
-  HeaterPower := V23
-  Temperature Error := V11
-  Temperature Change (last 10 sec) := V35
-  Profile := V3
-  Brewing := V101
-  Steaming := V103
-  Cleaning := V107
-  Sleeping := V110
-  CurrentTemp/TargetTemp (Type: SuperChart) := V2/V7
-  HeaterPower := V23
-  Water Temp changes :=V35
-```
-- Tab "PID Controller":
-```
-  Interzone P := V4
-  Interzone I := V5
-  Interzone D := V6
-  Outerzone P := V30
-  Outerzone I := V31
-  Outerzone D := V32
-  BrewPower   := V36
-  SteadyPower := V41
-  SteadyPower Offset Time := V43
-  SteadyPower Offset Power := V42
-  StartTemp := V12
-  Brew Detection Temperaturdrop := V34
-  PowerOffTimer :=V45  (read-only, pull)
-  TargetTemp Steam (Type: Numeric Input) := V50
-
-```
-- Tab "Preinfusion + Cleaning":
-```
-  Brew Time := V8
-  Preinfusion Time := V9
-  Preinfusion Pause := V10
-  Cleaning Cycles := V61   (read-only, pull)
-  Cleaning Interval:= V62  (read-only, pull)
-  Cleaning Pause := V63    (read-only, pull)
-```
+Current mappings can be found in the [source code](https://github.com/medlor/bleeding-edge-ranciliopid/blob/18a2fe3028311e9a963cc1ff8dc049f0ee41b62b/rancilio-pid/rancilio-pid.ino#L530)
 
 ## Alternative way to clone blynk app dashboard (experimental)
 - Login to your server on which blynk is installed
