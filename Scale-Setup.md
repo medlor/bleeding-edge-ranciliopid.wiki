@@ -8,12 +8,13 @@ Use a regular scale for 10€, mod it to use the internals (and optional the ori
  (Hint: this breakout is rather big, there are much smaller ones. But these are the once I am using)
 * Scale 500g: https://www.amazon.de/gp/product/B072QYDYDF/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1
 
-## 3D Printer Files (optional)
-made by Hoodie!! Many thanks
-https://www.thingiverse.com/thing:5226789 
+## 3D Printer models (optional)
+* [made by Tobias](https://github.com/medlor/bleeding-edge-ranciliopid/tree/master/3d-models/PerfectCoffeePid-Scale)
+* [made by Hoondie](https://www.thingiverse.com/thing:5226789 )!! Many thanks
+  
 
-## Sample pictures
-see git (TODO)
+## Sample pictures/movies
+* https://github.com/medlor/bleeding-edge-ranciliopid/tree/master/3d-models/PerfectCoffeePid-Scale
 
 ## userConfig
 just enable the setting in userConfig.h
