@@ -1,6 +1,6 @@
-It is recommended to modify the hardware switches (brew, hotwater, steam) so that they trigger GPIO pins of the ESP32. The PerfectCoffeePid software will then take these triggers and create actions (like starting the brew).
+It is recommended to modify the hardware switches (brew, hotwater, steam) so that they trigger GPIO pins of the ESP32. The PerfectCoffeePid software will then process these triggers and based on `GpioActions` trigger actions like starting the brew.
 
-Details about the hardware modifications are shown in:
+Details about the irreversible(!) hardware modifications are shown in:
 * https://voir.pt/2017/12/30/rancilio-silvia-bezugsschalter-als-softwareschalter-umruesten/
 * and the pictures found in https://github.com/medlor/bleeding-edge-ranciliopid/blob/master/pictures/hw-installation/full-control/
 
